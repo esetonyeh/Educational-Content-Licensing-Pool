@@ -182,7 +182,6 @@
     (ok content-id)
   )
 )
-
 ;; Purchase a license for content
 (define-public (purchase-license (content-id uint) (current-time uint))
   (let
