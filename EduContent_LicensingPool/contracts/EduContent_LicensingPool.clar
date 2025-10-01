@@ -60,7 +60,6 @@
   { user: principal, content-id: uint }
   uint ;; license-id
 )
-
 ;; Creator Earnings
 (define-map creator-balances
   principal
