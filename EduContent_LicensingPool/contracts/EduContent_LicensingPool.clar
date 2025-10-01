@@ -236,7 +236,6 @@
     (ok license-id)
   )
 )
-
 ;; Update content information (creator only)
 (define-public (update-content 
   (content-id uint)
