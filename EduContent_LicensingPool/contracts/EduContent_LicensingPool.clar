@@ -42,7 +42,6 @@
     created-at: uint
   }
 )
-
 ;; License Records
 (define-map licenses
   uint
