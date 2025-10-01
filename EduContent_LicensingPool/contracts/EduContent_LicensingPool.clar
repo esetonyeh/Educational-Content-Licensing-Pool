@@ -143,7 +143,6 @@
 )
 
 ;; Public functions
-
 ;; Register new educational content
 (define-public (register-content 
   (title (string-ascii 100))
