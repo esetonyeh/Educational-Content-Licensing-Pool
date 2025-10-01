@@ -298,7 +298,6 @@
     (ok balance)
   )
 )
-
 ;; Withdraw platform earnings (owner only)
 (define-public (withdraw-platform-earnings)
   (let
