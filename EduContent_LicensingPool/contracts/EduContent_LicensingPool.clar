@@ -281,7 +281,6 @@
     (ok true)
   )
 )
-
 ;; Withdraw creator earnings
 (define-public (withdraw-creator-earnings)
   (let
